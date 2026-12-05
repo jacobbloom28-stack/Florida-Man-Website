@@ -5489,6 +5489,150 @@ export const stories: Story[] = [
       sourceUrl:
         "https://www.tampafp.com/hard-hat-and-high-pants-winter-haven-man-arrested-after-bizarre-shopping-plaza-meltdown/",
     },
+    {
+      id: "ups-worker-pokemon-cards-stuart",
+      date: "November 30, 2026",
+      year: "2026",
+      month: "November",
+      day: "30",
+      city: "Stuart",
+      score: 66,
+      rubric: { absurdity: 15, humor: 15, floridaFactor: 12, unexpectedness: 11, headlineQuality: 8, sourceQuality: 5 },
+      title: "Florida UPS Worker Allegedly Swipes $46,000 in Pokemon Cards, Sells Some to the One Dealer Who Can Find the Owner",
+      description:
+        "A Stuart UPS employee is accused of stealing 52 packs of Pokemon cards stuck at his facility over a labeling error, then selling a few to a local dealer who tips off the cards' owner.",
+      fullStory:
+        "Mathew Mazur, 40, a UPS employee in Stuart, was arrested after a shipment of 52 packs of Pokemon cards worth about $46,000 disappeared while it was held at the facility because of a labeling error. Martin County detectives said Mazur was the only employee with access to the shipment while it was being processed, and that he sold several of the packs to a local card dealer. The dealer, who did not know the cards were stolen, got in touch with the victim, who was already searching for the missing cards, and then cooperated with investigators. Detectives recovered the remaining packs at Mazur's home, and he was charged with grand theft and dealing in stolen property and booked on a $40,000 bond.",
+      source: "WPTV",
+      sourceUrl:
+        "https://www.wptv.com/news/local-news/our-community-stuart-martin-county-okeechobee/ups-employee-arrested-after-46-000-in-pokemon-cards-stolen-in-stuart-sheriff-says",
+    },
+    {
+      id: "crossword-bandit-fort-myers",
+      date: "October 1, 2026",
+      year: "2026",
+      month: "October",
+      day: "1",
+      city: "Fort Myers",
+      score: 72,
+      rubric: { absurdity: 17, humor: 18, floridaFactor: 14, unexpectedness: 11, headlineQuality: 8, sourceQuality: 4 },
+      title: "Florida's 'Crossword Bandit' Allegedly Skips Out on Bar Tabs, Gets Recognized From Facebook at His Next Stop",
+      description:
+        "A Fort Myers man nicknamed the Crossword Bandit is accused of ordering beers at local bars, leaving a crossword behind, and walking out without paying.",
+      fullStory:
+        "Ronald Wladich, dubbed the Crossword Bandit, is accused of running out on tabs at several Fort Myers area restaurants and bars, where he was known for his blue sweatshirt, his chatty manner, ordering three Miller Lites and leaving a crossword behind. After he allegedly walked out of Buckett's Wings & More leaving only half a beer and an empty cigarette pack, a staff member at RonDao's Pizzeria & Sports Bar recognized him from a Facebook post the next morning, and Lee County deputies staked out the parking lot and arrested him. He was charged with defrauding a food or lodging establishment, plus DUI for allegedly riding his bike into a Wendy's parking lot while intoxicated. 'He got me,' said Angie Lessy of Buckett's.",
+      source: "WINK News",
+      sourceUrl:
+        "https://www.winknews.com/news/lee/fort-myers-man-dubbed-crossword-bandit-accused-of-leaving-open-tabs-at-numerous-bars/article_8080763e-b4bd-487a-95e5-4aced8b29811.html",
+    },
+    {
+      id: "old-man-mask-bank-robber-st-petersburg",
+      date: "October 12, 2026",
+      year: "2026",
+      month: "October",
+      day: "12",
+      city: "St. Petersburg",
+      score: 66,
+      rubric: { absurdity: 16, humor: 14, floridaFactor: 11, unexpectedness: 12, headlineQuality: 8, sourceQuality: 5 },
+      title: "Florida Man Allegedly Robs Two Banks in a Prosthetic 'Old Man' Mask, Keeps a Journal That Opens 'God's Best Friend Is a Bank Robber!'",
+      description:
+        "A St. Petersburg man is charged with robbing two Pinellas County banks disguised as an elderly man, the same trick tied to Texas heists that already sent him to federal prison.",
+      fullStory:
+        "David Sartin Jr., 40, of St. Petersburg, is charged in federal court with robbing a bank in Largo on Aug. 24 and another in St. Petersburg on Sept. 15 while wearing a prosthetic 'old man' mask with gray facial hair, a suit, a hat and dark-framed glasses. Investigators say he parked nearby, rode a bicycle up to the banks, told tellers not to include dye packs, and spray-painted his car's white roof black the day after the second robbery. He was on federal supervised release for five 2016 Texas bank robberies in which investigators say he used a similar mask, and searches of his home and storage unit turned up a second mask, a fake handgun and a handwritten journal that begins, 'God's Best friend is a Bank Robber!' He faces two counts of bank robbery, each carrying up to 20 years in prison.",
+      source: "FOX 13 Tampa Bay",
+      sourceUrl:
+        "https://www.fox13news.com/news/convicted-serial-bank-robber-disguised-old-man-accused-pinellas-county-heists",
+    },
+    {
+      id: "porsche-transport-dmv-lehigh-acres",
+      date: "March 23, 2026",
+      year: "2026",
+      month: "March",
+      day: "23",
+      city: "Lehigh Acres",
+      score: 73,
+      rubric: { absurdity: 18, humor: 18, floridaFactor: 12, unexpectedness: 13, headlineQuality: 8, sourceQuality: 4 },
+      title: "Florida Man Hired to Haul a Brand-New Porsche to Michigan Allegedly Drives It to the DMV Instead",
+      description:
+        "A Lehigh Acres man hired to transport a new Porsche is caught driving it to a DMV office, telling deputies it was smaller and more convenient while he renewed his license.",
+      fullStory:
+        "A customer hired a transport company to ship a 2026 Porsche and two Honda scooters to Michigan, then noticed the car's live tracking showed it moving around instead of sitting in a trailer, even though the company said the crew had been stopped by police. Lee County deputies traced the Porsche to a DMV office in Lehigh Acres, where they found Alfonso Estrada Avila driving it on March 23, 2026. He reportedly said he took the Porsche because it was 'smaller and more convenient' while he renewed his license. Detectives later found the trailer and both scooters intact, returned all three vehicles to the owner, and charged Estrada Avila with three counts of grand theft of a motor vehicle.",
+      source: "The National Desk",
+      sourceUrl:
+        "https://katu.com/news/nation-world/porsche-crime-arrest-florida-man-accused-of-taking-porsche-he-was-hired-to-deliver-on-a-joyride-lee-county-sheriffs-office-two-honda-scooters-to-michigan-midwest",
+    },
+    {
+      id: "stolen-inmate-uniform-hotel-trespass-brevard",
+      date: "March 20, 2026",
+      year: "2026",
+      month: "March",
+      day: "20",
+      city: "Brevard County",
+      score: 75,
+      rubric: { absurdity: 17, humor: 19, floridaFactor: 13, unexpectedness: 13, headlineQuality: 9, sourceQuality: 4 },
+      title: "Florida Man Arrested for Trespassing While Wearing a Jail Uniform He Stole After a Previous Stay",
+      description:
+        "A man who overstays his Brevard County hotel reservation is arrested while dressed in an inmate outfit he allegedly walked off with from another jail.",
+      fullStory:
+        "Brevard County deputies were called on March 20, 2026, after Farron Fullerton allegedly stayed at a hotel past his reservation and refused to leave, then resisted when deputies entered his room to arrest him for trespassing. He was wearing an inmate uniform from the Mitchell County Jail, and officials confirmed he had not escaped: he had allegedly stolen the outfit. 'I've heard of dress for success, but never dress for arrest!' Sheriff Wayne Ivey said. 'Who steals an inmate outfit?'",
+      source: "CBS12",
+      sourceUrl:
+        "https://cbs12.com/news/florida/florida-man-crime-dress-for-arrest-deputies-arrest-trespass-suspect-wearing-stolen-jail-outfit-florida-man-brevard-county-sheriffs-office-funny-florida-mitchell-county-jail",
+    },
+    {
+      id: "bmw-ebt-card-pompano-beach",
+      date: "March 22, 2016",
+      year: "2016",
+      month: "March",
+      day: "22",
+      city: "Pompano Beach",
+      score: 79,
+      rubric: { absurdity: 20, humor: 19, floridaFactor: 13, unexpectedness: 13, headlineQuality: 9, sourceQuality: 5 },
+      title: "Florida Man Tries to Buy a $60,000 BMW With an EBT Card, Comes Back the Next Night and Steals It",
+      description:
+        "After a Pompano Beach dealership turns down his EBT card, a man returns to steal the BMW plus keys to 60 other cars, then gets caught when it runs out of gas.",
+      fullStory:
+        "Nicholas Jackson, 36, tried to buy a $60,000 BMW from a Pompano Beach dealership using an EBT card and a credit card, and the dealership turned him away. Deputies said he came back the next night and took the BMW along with the keys to 60 other vehicles. The SUV ran out of gas in Martin County, where deputies found him with the car and the keys, reportedly without enough money to fill it back up. He was charged with grand theft auto.",
+      source: "CBS News (AP)",
+      sourceUrl:
+        "https://www.cbsnews.com/amp/news/deputies-florida-man-steals-bmw-tried-to-buy-with-food-stamp-card",
+    },
+    {
+      id: "walmart-mobility-scooter-dui-melbourne",
+      date: "July 24, 2022",
+      year: "2022",
+      month: "July",
+      day: "24",
+      city: "Melbourne",
+      score: 71,
+      rubric: { absurdity: 17, humor: 18, floridaFactor: 14, unexpectedness: 11, headlineQuality: 8, sourceQuality: 3 },
+      title: "Florida Man Charged With DUI for Driving a Walmart Mobility Scooter Into the Shelves While Sipping Vodka",
+      description:
+        "A Melbourne man rides a Walmart motorized scooter through the aisles, bumping shelves and displays while allegedly drinking vodka from a bottle in the basket.",
+      fullStory:
+        "Melbourne police were called to a Walmart about an 'intoxicated male on a motorized scooter,' and surveillance video reportedly showed Aaron Gregory, 39, riding one of the store's scooters through the aisles, hitting shelves and displays and nearly striking other shoppers. Police said he had been drinking vodka from a bottle hidden in a backpack in the scooter's basket, was swaying with glassy eyes, and would not answer questions or produce identification. He was charged with DUI, refusing a breath test, disorderly intoxication and violating an open container ordinance, and was held at the Brevard County Jail on a $3,000 bond.",
+      source: "Sebastian Daily",
+      sourceUrl:
+        "https://sebastiandaily.com/crime/man-charged-with-dui-while-driving-walmart-scooter-in-melbourne-34886",
+    },
+    {
+      id: "lady-lake-dui-worse-things-in-the-world",
+      date: "January 6, 2024",
+      year: "2024",
+      month: "January",
+      day: "6",
+      city: "Lady Lake",
+      score: 61,
+      rubric: { absurdity: 13, humor: 15, floridaFactor: 13, unexpectedness: 9, headlineQuality: 7, sourceQuality: 4 },
+      title: "Florida Woman Arrested for DUI Tells the Officer There Are 'Way Much Worse Things Going On in the World Than Me'",
+      description:
+        "A 74-year-old Lady Lake driver who clips a curb turning against a red light insists during her DUI stop that police should be handcuffing real criminals instead.",
+      fullStory:
+        "Ann Marie Civetti, 74, was pulled over in Lady Lake on the night of Jan. 6, 2024, after turning left against a red signal and hitting a curb. The officer reported a strong odor of alcohol and glassy, bloodshot eyes, and wrote that she kept saying 'there are way much worse things going on in the world than me right now' and that there were many other real criminals who needed to be handcuffed. During one sobriety exercise she counted to nine without actually taking the steps and announced she was done, and at the jail she breathed in and out instead of blowing until the breath machine ended the test. She was charged with DUI and released on a $1,000 bond.",
+      source: "The National Desk",
+      sourceUrl:
+        "https://wjla.com/news/nation-world/arrested-ann-marie-civetti-dui-florida-driving-worse-things-world-police-officer-lady-lake-confused-field-sobriety-exercises-breath-sample",
+    },
   ];
 
 // O(1) id -> array-index lookup, built once at module load instead of every
