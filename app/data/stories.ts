@@ -5633,6 +5633,78 @@ export const stories: Story[] = [
       sourceUrl:
         "https://wjla.com/news/nation-world/arrested-ann-marie-civetti-dui-florida-driving-worse-things-world-police-officer-lady-lake-confused-field-sobriety-exercises-breath-sample",
     },
+    {
+      id: "windermere-dine-and-dash-fake-community-service",
+      date: "December 7, 2026",
+      year: "2026",
+      month: "December",
+      day: "7",
+      city: "Windermere",
+      score: 72,
+      rubric: { absurdity: 18, humor: 17, floridaFactor: 12, unexpectedness: 12, headlineQuality: 8, sourceQuality: 5 },
+      title: "Florida Woman on Probation for a $2,300 Dine-and-Dash Allegedly Fakes Her Community Service Paperwork, Gets Arrested Again",
+      description:
+        "A woman sentenced to 30 hours of community service for skipping out on a $2,300 restaurant bill allegedly hands a judge a made-up certificate instead.",
+      fullStory:
+        "Samira Teku, 55, was arrested in 2024 after deputies say she brought a party of 14 to Bella Tuscany Restaurant in Windermere, ran up more than $2,300 in charges, claimed she had left her wallet in another purse and never paid. She pleaded no contest to defrauding an innkeeper and was given probation, restitution and 30 hours of community service. At a probation violation hearing she told the judge the hours were done, and when he gave her 72 hours to prove it, she allegedly turned in a document claiming service at a Haines City youth center that had no record of her. She was arrested again on charges of perjury, forgery, making false official statements and fabricating evidence.",
+      source: "Click Orlando (WKMG)",
+      sourceUrl:
+        "https://www.clickorlando.com/news/local/2026/12/08/florida-woman-faked-community-service-after-2300-dine-and-dash-deputies-say/",
+    },
+    {
+      id: "pinellas-park-gta-vi-reenactment",
+      date: "December 6, 2026",
+      year: "2026",
+      month: "December",
+      day: "6",
+      city: "Pinellas Park",
+      score: 77,
+      rubric: { absurdity: 20, humor: 18, floridaFactor: 15, unexpectedness: 12, headlineQuality: 9, sourceQuality: 3 },
+      title: "Florida Man Arrested Breaking Into a Pickup Says He Wanted to Reenact GTA VI and Wasn't Sure He Had Stopped Playing",
+      description:
+        "A Pinellas Park man caught burglarizing a pickup truck tells police he was copying Grand Theft Auto VI and could not tell whether he was still in the game.",
+      fullStory:
+        "Felix Canizales, 29, was caught early on a Sunday breaking into a 2004 Chevy truck parked outside its owner's Pinellas Park home, and after a chase he was tased and taken into custody. At a St. Petersburg hospital, he allegedly told officers he had been 'robbing banks, stealing vehicles, and making money' in GTA VI and 'wanted to reenact the activities from the video game in real life.' Because he was intoxicated, the complaint says, he 'was unsure whether he was still playing the video game or experiencing real life,' and after his arrest he asked, 'Am I having a bad dream?' He was charged with burglary of an unoccupied conveyance, battery and resisting arrest, and was released on $16,000 bond.",
+      source: "The Smoking Gun",
+      sourceUrl:
+        "https://www.thesmokinggun.com/documents/bizarre/gta-reenactment-bust-385290",
+    },
+    {
+      id: "palm-coast-walmart-entire-cash-register",
+      date: "December 10, 2023",
+      year: "2023",
+      month: "December",
+      day: "10",
+      city: "Palm Coast",
+      score: 67,
+      rubric: { absurdity: 17, humor: 15, floridaFactor: 12, unexpectedness: 11, headlineQuality: 8, sourceQuality: 4 },
+      title: "Florida Man Runs Out of Walmart Carrying an Entire Cash Register, Gets Caught Wearing the Same Key West Shirt in a Social Media Photo",
+      description:
+        "A man walks out of a Palm Coast Walmart with a whole cash register and is later identified partly by a social media photo of him in the same red Key West shirt.",
+      fullStory:
+        "On Dec. 10, 2023, a man in a red shirt picked up an entire cash register at the Walmart on Cypress Point Parkway in Palm Coast, pushed past an employee who tried to stop him, and walked out with it. Flagler County investigators used facial recognition to identify him as John Michael Wakefield, 43, of Wellington, a convicted felon released in 2021, and found a social media photo of him in the same red 'Key West' shirt he wore during the theft. A month later Florida Highway Patrol arrested him at a Turnpike service plaza in Ocoee, where deputies found the shirt, methamphetamine, a ski mask and an airsoft pellet gun in his vehicle. He was charged with unarmed burglary of an occupied structure and grand theft, and Sheriff Rick Staly said Wakefield 'didn't learn from his previous time behind bars.'",
+      source: "FOX 13 Tampa Bay",
+      sourceUrl:
+        "https://www.fox13news.com/news/florida-deputies-on-the-hunt-for-man-accused-of-making-off-with-entire-cash-register-from-walmart",
+    },
+    {
+      id: "tampa-jet-ski-bui-bye",
+      date: "December 2, 2026",
+      year: "2026",
+      month: "December",
+      day: "2",
+      city: "Tampa",
+      score: 69,
+      rubric: { absurdity: 16, humor: 18, floridaFactor: 16, unexpectedness: 9, headlineQuality: 6, sourceQuality: 4 },
+      title: "Florida Man Asked His Name by a Wildlife Officer Says 'Oh, I Don't Know. Bye!' and Speeds Off on a Jet Ski, Then Comes Back and Falls Off It",
+      description:
+        "A jet skier stopped for suspected boating under the influence near the Courtney Campbell Causeway answers with 'Bye!' and flees, then returns 45 minutes later and falls off.",
+      fullStory:
+        "Around 7:45 p.m. on Dec. 2, an FWC officer spotted Ryan Matthew Carll, 43, of Tampa riding a jet ski without a life jacket more than half an hour after sunset near the Courtney Campbell Causeway and stopped him at the boat ramp dock. When the officer asked his name, body camera video shows Carll revving the engine, saying 'Oh, I don't know. Bye!' and speeding away as a Yeti cup and an open White Claw Surge Peach fell into the water. Officers found his truck and trailer in the parking lot and waited, and about 45 minutes later he came back, fell off the jet ski and struggled to stand as he walked to his truck. He was charged with boating under the influence, fleeing or attempting to elude in a boat, resisting a fish and wildlife officer, resisting an officer without violence and corruption by threat against a public servant.",
+      source: "WFTV",
+      sourceUrl:
+        "https://www.wftv.com/news/trending/bye-florida-man-charged-with-boating-under-influence-after-fleeing-jet-ski/W76K5HKQERBGNDRLYXGBURFZXA/",
+    },
   ];
 
 // O(1) id -> array-index lookup, built once at module load instead of every
